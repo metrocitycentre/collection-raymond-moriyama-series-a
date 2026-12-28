@@ -1,41 +1,108 @@
 # Global Television Network
-**METROCITYCENTRE — Raymond Moriyama Collection, Series A**
+**81 Barber Greene Road • Don Mills, Toronto**
+Raymond Moriyama Collection — Series A | Version 1.5
 
-A recreation of the Global Television Network broadcasting complex at 81 Barber Greene Road, Don Mills, Toronto. The site brings together the familiar office facade, production studios, satellite dishes, landmark entrance sign, three flagpoles, and a fleet of Global News and mobile production vehicles, including Wintario.
 
-This is a personal tribute to a familiar Toronto landmark and my former workplace. The design brings together recognizable details from different periods of the facility’s history rather than representing one specific year.
+## 01 / Description
 
-## Features
-- 11 × 11 ploppable commercial landmark with 240 CO$$ jobs.
-- Custom illuminated monument, studio and warehouse lighting.
-- Independent parked vehicles and production trucks.
-- Original METROCITYCENTRE building query with historical information and live game statistics.
-- MaxisNite and DarkNite editions.
-- No external asset dependencies.
+A recreation of the Global Television Network broadcasting complex at 81 Barber Greene Road in Don Mills, Toronto, and the first release in the METROCITYCENTRE Raymond Moriyama Collection — Series A.
 
-## Building specifications
-| Specification | Value |
+This 11 × 11 ploppable commercial landmark brings together the familiar black-brick office facade, broadcast studios, warehouse, rooftop skylights, satellite dishes, antenna mast, landscaped entrance and distinctive triangular Global monument sign. The site also features the Global News fleet and the Global Television and Wintario mobile production vehicles.
+
+
+## 02 / About the building
+
+This project is a personal tribute to a Toronto landmark and my former workplace. Rather than reproducing a single year, the design combines details from different periods of the complex's history: the classic Global branding and broadcast fleet, alongside the office facade familiar to me from my time working at Global in the early 2000s.
+
+There's even a small personal Easter egg hidden in a corner office.
+
+
+## 03 / Features
+
+- 240 medium-wealth commercial office (CO$$) jobs.
+- Detailed campus with 37 parked vehicles, including Global News Newsmobiles and Global and Wintario production trucks.
+- Three flagpoles, illuminated monument sign and selective warehouse, studio and office night lighting.
+- Custom METROCITYCENTRE query window with building history and live gameplay statistics.
+- Separate MaxisNite and DarkNite editions; one consolidated DAT per edition.
+
+
+## 04 / Building specifications
+
+### General
+
+| Property | Value |
 | --- | --- |
-| Lot | 11 × 11 |
-| Jobs | 240 CO$$ |
-| Plop | §68,000 |
-| Bulldoze | §4,200 |
+| Classification | Ploppable commercial landmark (CO$$) |
+| Lot size | 11 × 11 tiles (176 × 176 m) |
+| Employment | 240 CO$$ jobs |
+| Menu | Landmarks — Big G icon |
+| Plop cost | §68,000 |
+| Bulldoze cost | §4,200 |
 | Monthly cost | §0 |
-| Power | 95 |
-| Water | 32 |
+| Power consumption | 95 |
+| Water consumption | 32 |
 | Flammability | 35 |
-| Menu | Landmarks |
-| Version | 1.5 |
+| Query | Custom MCC Global Query v0.5 |
 
-## Installation
-Choose **one** edition only. MaxisNite is intended for the standard game lighting; DarkNite is intended for a corresponding dark-night lighting environment. Install using sc4pac when the package is available, or extract the selected ZIP into a dedicated folder in your SimCity 4 Plugins directory. Remove older test versions and the other lighting edition first. Do not manually place files inside a directory managed by sc4pac.
+### Environmental effects
 
-## Compatibility
-This release is designed for the standard SimCity 4 camera views. Arbitrary viewing angles using the 3D Camera DLL are not supported. The driveways are decorative; no custom transit paths or through-network functions are included.
+| Type | Amount | Radius (tiles) |
+| --- | --- | --- |
+| Air pollution | 2 | 2 |
+| Water pollution | 1 | 2 |
+| Garbage | 9 | 0 |
+| Radiation | 0 | 0 |
 
-## Credits and support
-Architectural tribute to Raymond Moriyama. Thanks to the SimCity 4 modding community and the maintainers of Blender, BAT4Blender, FSHGen, PIM-X, Reader, and sc4pac.
+No explicit crime-modifying property is defined.
 
-Visit https://metrocitycentre.com/downloads/global-television-don-mills/ for downloads and building information, https://metrocitycentre.com/projects/global-television/ for the project, and https://metrocitycentre.com/support/ for support.
 
-EDITORIAL NOTE (remove before publication): Confirm applicable credit/license notices, final asset URLs, actual release date and any remaining audit stats. Publish only after the packed release has passed verification.
+## 05 / Installation
+
+Recommended: install through sc4pac once the STEX channel has indexed the package. Search for metrocitycentre:global-television-network and select the lighting variant appropriate for your game.
+
+Manual installation: download ONE edition only. MaxisNite is for standard SimCity 4 night lighting; DarkNite is for a compatible dark-night lighting environment.
+
+1. Remove any previous or test versions of this lot and the other lighting edition from your Plugins folder.
+2. Extract the selected ZIP to a dedicated subfolder of Documents/SimCity 4/Plugins; for example, 300-commercial/metrocitycentre/Global Television Network. Install only the DAT; metadata.yaml is for sc4pac, not the game.
+3. Load a city, open the Landmarks menu, and look for the Big G icon. Place the lot on level ground with the main driveway facing an adjacent road.
+
+Do not install both editions or mix manual and sc4pac-managed copies.
+
+
+## 06 / Dependencies
+
+None required for the building. All custom models, vehicles, textures, lot and query resources are included. The DarkNite variant is designed for a compatible dark-night environment; sc4pac's Simtropolis channel manages its standard night-mode lighting-mod dependency automatically.
+
+
+## 07 / Compatibility
+
+Designed for the original SimCity 4 camera angles and normal zoom levels. Arbitrary views with the optional 3D Camera DLL are not supported in this release. Driveways are decorative and are not transit-enabled; no custom through-network paths are provided.
+
+
+## 08 / Version information
+
+### Release
+
+| Property | Value |
+| --- | --- |
+| Building version | 1.5 |
+| Release date | December 28, 2026 |
+| Lighting editions | MaxisNite / DarkNite |
+| Collection | Raymond Moriyama Collection — Series A |
+
+
+## 09 / Credits
+
+Created by Donald Blair / METROCITYCENTRE, with appreciation for the architectural legacy of Raymond Moriyama and the SimCity 4 modding community.
+
+Thanks to the creators and maintainers of Blender, BAT4Blender, FSHGen, PIM-X, iLive Reader, sc4 CLI and sc4pac for making projects like this possible. Global Television and Wintario branding is represented for historical and architectural context; this is an unofficial fan-made recreation.
+
+
+## 10 / More information and support
+
+Visit metrocitycentre.com for the building history, official downloads and the rest of the collection.
+
+- [Building page](https://metrocitycentre.com/downloads/global-television-don-mills/)
+- [Project](https://metrocitycentre.com/projects/global-television/)
+- [Support](https://metrocitycentre.com/support/)
+- [GitHub release](https://github.com/metrocitycentre/collection-raymond-moriyama-series-a/releases/tag/global-television-v1.5)
