@@ -1,0 +1,7 @@
+# METROCITYCENTRE — Global Television Network
+# STEX opt-in; set version 1.5 on the STEX listing.
+# The channel generates the assets, version, night-mode variants and gallery.
+name: global-television-network
+subfolder: 300-commercial
+info:
+  summary: Global Television Network — Don Mills, Toronto
